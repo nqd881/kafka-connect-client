@@ -1,0 +1,16 @@
+export enum ConnectorStateValue {
+  UNASSIGNED = "UNASSIGNED",
+  RUNNING = "RUNNING",
+  PAUSED = "PAUSED",
+  STOPPED = "STOPPED",
+  FAILED = "FAILED",
+  RESTARTING = "RESTARTING",
+}
+
+export enum TaskStateValue {
+  UNASSIGNED = "UNASSIGNED",
+  RUNNING = "RUNNING",
+  PAUSED = "PAUSED",
+  FAILED = "FAILED",
+  RESTARTING = "RESTARTING",
+}
